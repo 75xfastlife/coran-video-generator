@@ -1,0 +1,24 @@
+{
+  "name": "coran-video-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Studio de création de vidéos coraniques professionnelles – texte arabe, traduction française et récitation synchronisés",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "dev:api": "npm run dev --workspace=apps/api",
+    "build": "npm run build --workspaces --if-present",
+    "start": "npm run start --workspace=apps/web",
+    "lint": "npm run lint --workspaces --if-present",
+    "test:audio": "node scripts/test-audio-availability.js",
+    "generate:sample": "node scripts/generate-sample.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Coran Video Generator"
+}
